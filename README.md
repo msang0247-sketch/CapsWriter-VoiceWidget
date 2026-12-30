@@ -23,7 +23,7 @@
 
 包含官方 CapsWriter-Offline v2.6 程序 + Qwen3-ASR-1.7B-q5_k 模型 + ffmpeg + 调好的配置/热词 + 语音小浮窗 exe 和源码 + 使用说明，约 2.4GB。
 
-- 夸克网盘（国内下载快，无需提取码）：https://pan.quark.cn/s/1c9f59755c03
+- 夸克网盘（国内下载快，无需提取码）：https://pan.quark.cn/s/d483cbed6f87
 - GitHub Releases：https://github.com/msang0247-sketch/CapsWriter-VoiceWidget/releases/latest
 
 > GitHub 单个 Release 附件上限 2GB，所以完整包拆成了 `CapsWriter-GPT-Full-v2.6-part1.zip` 和 `CapsWriter-GPT-Full-v2.6-part2.zip` 两个分卷。
